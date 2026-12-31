@@ -40,6 +40,8 @@ Programs are organized by continent and listed alphabetically within each region
 | [WashU International Student Research Internship Program](https://engineering.washu.edu/academics/undergraduate-research/international-student-research-internship-program.html) | TBD | Summer engineering research program for students enrolled at international universities |
 | [Yale CS Research Internship Program](https://engineering.yale.edu/academic-study/departments/computer-science/undergraduate-study/research-internship-program) | TBD | Research internship in computer science; remote internships may be possible for international students |
 
+| [WHOI Summer Student Fellowship (2027)](https://www.whoi.edu/what-we-do/educate/undergraduate-programs/summer-student-fellowship/ssf-admissions/) | February 1, 2027 | Open worldwide to rising undergraduate seniors in biology, chemistry, engineering, math, physics, and ocean sciences; flexible 10-12 weeks (late May to mid-June start); $743/week stipend, shared housing, and $740 travel allowance. Filter dates and export `.ics` deadlines on [Labweave](https://labweave.co/labs/join/summer#elig=worldwide) |
+
 ---
 
 ### Europe
@@ -56,6 +58,7 @@ Programs are organized by continent and listed alphabetically within each region
 | [ISTA Summer Fellowship](https://phd.pages.ist.ac.at/isternship/) | February 05, 2026 (expected) | Research fellowship in Austria across computer science and related fields; stipend and housing support |
 | [Summer@EPFL](https://summer.epfl.ch/) | Nov 29 (annually) | 3-month fellowship at EPFL for international BSc/MSc students in CS, CE, Telecom, and EE |
 | [The Cornell, Maryland, Max Planck Pre-doctoral Research School in Computer Science (CMMRS 2026)](https://cmmrs.mpi-sws.org/) | February 14, 2026 | One-week immersive pre-doctoral research school; travel funding available |
+| [Vienna BioCenter Summer School (2027)](https://training.vbc.ac.at/summer-school/) | January 11, 2027 | Open worldwide to undergraduate and Master's students in life sciences and computational biology; 9 weeks (Jul 1 to Aug 31, 2027); ~EUR 820/mo net stipend, free OeAD housing, travel, transit card, and visa coverage; no application fee. Compare dates and host labs on [Labweave](https://labweave.co/labs/join/summer#elig=worldwide) |
 
 ---
 
